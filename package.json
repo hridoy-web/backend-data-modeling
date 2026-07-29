@@ -1,0 +1,19 @@
+{
+  "name": "backend-design",
+  "version": "1.0.0",
+  "description": "complete backend design",
+  "keywords": [
+    "node"
+  ],
+  "license": "ISC",
+  "author": "Hridoy Chowdhury",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.8.1"
+  }
+}
